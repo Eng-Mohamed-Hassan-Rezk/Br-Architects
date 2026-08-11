@@ -119,11 +119,6 @@ body {
    HERO
 ========================================================= */
 
-#home {
-    position: relative;
-
-    overflow: hidden;
-}
 
 .hero-img {
     display: block;
